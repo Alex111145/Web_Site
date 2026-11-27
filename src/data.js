@@ -118,6 +118,19 @@ export const solarDinoData = {
 
 export const listProyek = [
   {
+    id: 8,
+    image: Project8,
+    title: "Drone SLAM & Loop Closure",
+    subtitle: "SLAM with loop closure on drone flights...",
+    fullDescription: "Upcoming project: SLAM with loop closure on drone flights, to estimate the drone trajectory and build a consistent 3D point cloud map of large areas, removing drift when the drone returns to places already seen.",
+    cvDescription: "Drone SLAM with loop closure for drift-free trajectories and 3D maps.",
+    anno: "2026",
+    soon: true,
+    borderColor: "#EC4899",
+    gradient: "linear-gradient(145deg, #EC4899, #000)",
+    dad: "50",
+  },
+  {
     id: 7,
     image: Project7,
     title: "Visual Odometry for Ground Robots",
@@ -128,19 +141,6 @@ export const listProyek = [
     soon: true,
     borderColor: "#06B6D4",
     gradient: "linear-gradient(145deg, #06B6D4, #000)",
-    dad: "50",
-  },
-  {
-    id: 8,
-    image: Project8,
-    title: "Drone SLAM & Loop Closure",
-    subtitle: "SLAM with loop closure on drone flights, starting December 2026...",
-    fullDescription: "Upcoming project, starting December 2026: SLAM with loop closure on drone flights, to estimate the drone trajectory and build a consistent 3D point cloud map of large areas, removing drift when the drone returns to places already seen.",
-    cvDescription: "From Dec 2026: drone SLAM with loop closure for drift-free trajectories and 3D maps.",
-    anno: "2026",
-    soon: true,
-    borderColor: "#EC4899",
-    gradient: "linear-gradient(145deg, #EC4899, #000)",
     dad: "75",
   },
   {
