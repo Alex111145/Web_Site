@@ -15,7 +15,7 @@ const OUT = path.join(root, 'public/assets/Alessio_Gervasini_CV.pdf');
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
 // ── fixed parts of the CV (not in data.js) ──
-const ABOUT = 'Co-Founder SolarDino | Passionate about Artificial Intelligence. Beyond a strong interest in image recognition and object detection.';
+const ABOUT = 'Co-Founder SolarDino | Passionate about Artificial Intelligence & SLAM. Beyond a strong interest in image recognition and object detection.';
 const SOLARDINO = { text: 'Italian company using drones and in-house AI for inspection, mapping and 3D modeling.', url: 'https://www.solardino.it' };
 const HOBBIES = ['Volleyball', 'Reading AI Papers', 'Pilot & Developer DJI', 'Object Detection', 'SLAM Analysis'];
 const EDUCATION = [
@@ -71,7 +71,7 @@ h1 .b{display:block;font-weight:700;font-size:38pt;letter-spacing:.3pt}
 .title{font-size:15pt;color:#111827;font-weight:400}
 .sub{font-size:7.6pt;color:#6b7280;letter-spacing:0;margin:3pt -40pt 0;font-style:italic;white-space:nowrap;line-height:1.35}
 .side h3{font-family:'Outfit',sans-serif;font-weight:700;font-size:14pt;letter-spacing:1.4pt;color:#fff;line-height:1.2}
-.about{left:25.3pt;top:258pt;width:192pt;font-size:8.2pt;color:#eef3f9}
+.about{left:25.3pt;top:249pt;width:192pt;font-size:8.2pt;color:#eef3f9}
 .sd{left:21.7pt;top:478pt;width:192pt;font-size:8pt;line-height:1.4;color:#eef3f9}
 .c{left:21.5pt;width:200pt;display:flex;gap:9pt;align-items:center;font-size:7.4pt;color:#fff}
 .c i{flex:none;width:11pt;height:11pt;background:#fcfcfc;border-radius:1.5pt;display:flex;align-items:center;justify-content:center}
@@ -110,7 +110,7 @@ h1 .b{display:block;font-weight:700;font-size:38pt;letter-spacing:.3pt}
 </div>
 
 <div class="side">
-  <h3 class="abs" style="left:21.7pt;top:225pt">About Me</h3>
+  <h3 class="abs" style="left:21.7pt;top:218pt">About Me</h3>
   <p class="abs about">${esc(ABOUT)}</p>
 
   <h3 class="abs" style="left:21.7pt;top:307pt">Contact</h3>
