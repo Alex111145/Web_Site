@@ -31,6 +31,7 @@ import Tools33 from "/assets/tools/terra.jpeg";
 import Tools34 from "/assets/tools/gitlab.png";
 import Tools35 from "/assets/tools/raspberrypi.png";
 import Tools36 from "/assets/tools/cloudflare.png";
+import Tools37 from "/assets/tools/slam.png";
 
 
 // --- IMPORTAZIONE LOGHI CERTIFICATI (Icone Griglia) ---
@@ -92,6 +93,7 @@ export const listTools = [
   { id: 34, gambar: Tools34, nama: "GitLab",                ket: "Repository & CI/CD",              dad: "3100", done: true, desc: "DevOps platform used for issue boards, merge requests and GitLab CI/CD pipelines for automated build, test and deploy." },
   { id: 35, gambar: Tools35, nama: "Raspberry Pi Pico W",   ket: "Embedded Hardware",               dad: "3200", done: true, cv: false, desc: "RP2040 microcontroller board with WiFi, programmed in C with the Pico SDK for sensor acquisition (I2C), MQTT communication and embedded debugging." },
   { id: 36, gambar: Tools36, nama: "Cloudflare",            ket: "Hosting, CDN & Edge",             dad: "3300", done: true, desc: "Cloud platform used to host web apps on Cloudflare Pages, with Workers, R2 storage, DNS and CDN for fast and secure delivery." },
+  { id: 37, gambar: Tools37, nama: "SLAM",                  ket: "Localization & Mapping",          dad: "3400", done: true, desc: "Simultaneous Localization and Mapping: estimating a robot or drone trajectory while building a map of the scene, with loop closure and pose graph optimization to remove drift." },
 ];
 
 // --- SEZIONE PROGETTI ---
@@ -101,6 +103,7 @@ import Project4 from "/assets/project/biblo.png";
 import Project5 from "/assets/project/compgraph.jpg";
 import Project6 from "/assets/project/pico.jpg";
 import Project7 from "/assets/project/visual_slam.jpg";
+import Project8 from "/assets/project/drone_slam.jpg";
 
 // --- AZIENDA / SOFTWARE DI PUNTA ---
 import SolarDinoImg from "/assets/project/solar.png"; 
@@ -117,15 +120,28 @@ export const listProyek = [
   {
     id: 7,
     image: Project7,
-    title: "Visual Odometry & SLAM for Ground Robots",
+    title: "Visual Odometry for Ground Robots",
     subtitle: "A downward camera tracks a wheeled robot from the floor texture...",
-    fullDescription: "Project at SUPSI: visual odometry and SLAM for a wheeled robot with a downward OAK-D Pro camera. ORB/SIFT keyframes vs AI models (VGGT), loop closures and an SE(2) pose graph: about 1 cm error over 4 m.",
-    cvDescription: "Visual odometry and SLAM for a wheeled robot with a downward camera (ORB-SIFT-VGGT).",
+    fullDescription: "Project at SUPSI: visual odometry for a wheeled robot with a downward OAK-D Pro camera, comparing classic feature pipelines (ORB/SIFT) with the VGGT AI model.",
+    cvDescription: "Visual odometry for a wheeled robot with a downward camera: classic (ORB-SIFT) vs VGGT.",
     anno: "2026",
     soon: true,
     borderColor: "#06B6D4",
     gradient: "linear-gradient(145deg, #06B6D4, #000)",
     dad: "50",
+  },
+  {
+    id: 8,
+    image: Project8,
+    title: "Drone SLAM & Loop Closure",
+    subtitle: "SLAM with loop closure on drone flights, starting December 2026...",
+    fullDescription: "Upcoming project, starting December 2026: SLAM with loop closure on drone flights, to estimate the drone trajectory and build a consistent 3D point cloud map of large areas, removing drift when the drone returns to places already seen.",
+    cvDescription: "From Dec 2026: drone SLAM with loop closure for drift-free trajectories and 3D maps.",
+    anno: "2026",
+    soon: true,
+    borderColor: "#EC4899",
+    gradient: "linear-gradient(145deg, #EC4899, #000)",
+    dad: "75",
   },
   {
     id: 5,
