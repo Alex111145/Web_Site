@@ -124,7 +124,7 @@ export const listProyek = [
     subtitle: "SLAM with loop closure on drone flights...",
     fullDescription: "Upcoming project: SLAM with loop closure on drone flights, to estimate the drone trajectory and build a consistent 3D point cloud map of large areas, removing drift when the drone returns to places already seen.",
     cvDescription: "Drone SLAM with loop closure for drift-free trajectories and 3D maps.",
-    anno: "2026",
+    anno: "2027",
     soon: true,
     borderColor: "#EC4899",
     gradient: "linear-gradient(145deg, #EC4899, #000)",
