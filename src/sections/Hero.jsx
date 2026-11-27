@@ -38,7 +38,7 @@ const Hero = ({ onDownloadCV }) => {
               <em className="text-accent">Gervasini</em>
             </h1>
             <p className="lead hero-in mt-7 max-w-[36rem]" style={{ "--d": "160ms" }}>
-              Master&rsquo;s student at SUPSI in Zurich and Lugano, passionate about Artificial Intelligence, with a strong interest in image recognition and object detection.
+              Master&rsquo;s student at SUPSI in Zurich and Lugano, passionate about Artificial Intelligence &amp; SLAM, with a strong interest in image recognition and object detection.
             </p>
 
             <figure className="hero-in mt-8 max-w-[36rem] flex items-start gap-4 border-l border-accent pl-5" style={{ "--d": "240ms" }}>
