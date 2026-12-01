@@ -99,7 +99,6 @@ export const listTools = [
 // --- SEZIONE PROGETTI ---
 import Project2 from "/assets/project/super.png"; 
 import Project3 from "/assets/project/artigiano.jpg"; 
-import Project4 from "/assets/project/biblo.png"; 
 import Project5 from "/assets/project/compgraph.jpg";
 import Project6 from "/assets/project/pico.jpg";
 import Project7 from "/assets/project/visual_slam.jpg";
@@ -154,6 +153,7 @@ export const listProyek = [
     soon: true,
     borderColor: "#F59E0B",
     gradient: "linear-gradient(145deg, #F59E0B, #000)",
+    url: "https://github.com/Alex111145/CompGraph",
     dad: "100",
   },
   {
@@ -194,19 +194,6 @@ export const listProyek = [
     gradient: "linear-gradient(180deg, #10B981, #000)",
     url: "https://github.com/Alex111145/ArtigianatoOnline",
     dad: "300",
-  },
-  {
-    id: 4,
-    image: Project4,
-    title: "Book Recommender",
-    subtitle: "A recommendation engine for book enthusiasts...",
-    fullDescription: "A recommendation system that suggests books to users by analyzing reading patterns.",
-    cvDescription: "A recommendation system that suggests books to users.",
-    anno: "2024",
-    borderColor: "#3B82F6",
-    gradient: "linear-gradient(145deg, #3B82F6, #000)",
-    url: "https://github.com/Alex111145/BookRecommender",
-    dad: "400",
   }
 ];
 
