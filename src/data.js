@@ -109,7 +109,7 @@ import CompGraphG1 from "/assets/project/compgraph_gallery_1.jpg";
 import VoKeypoints from "/assets/project/vo_gallery_keypoints.jpg";
 import VoCurve from "/assets/project/vo_orb_curve.jpg";
 import PicoBoard from "/assets/project/pico_board.jpg";
-import PicoG2 from "/assets/project/pico_gallery_2.jpg";
+import PicoG1 from "/assets/project/pico_gallery_1.jpg";
 import SuperG1 from "/assets/project/super_gallery_1.jpg";
 import SuperG2 from "/assets/project/super_gallery_2.jpg";
 import ArtigG1 from "/assets/project/artig_gallery_1.jpg";
@@ -192,7 +192,7 @@ export const listProyek = [
     url: "https://github.com/Alex111145/TSM_PicoW_Blinky",
     gallery: [
       { src: PicoBoard, caption: "Raspberry Pi Pico board (RP2040) that runs the C firmware" },
-      { src: PicoG2, caption: "C4 container architecture of the system" },
+      { src: PicoG1, caption: "Live readings, 48 h chart and climate recommendation" },
     ],
     dad: "150",
   },
