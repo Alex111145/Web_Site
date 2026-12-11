@@ -1,4 +1,3 @@
-import Marquee from "../components/Marquee/Marquee";
 import { listProyek } from "../data";
 
 const Projects = ({ onSelect }) => (
@@ -16,15 +15,11 @@ const Projects = ({ onSelect }) => (
       </header>
     </div>
     <div data-reveal style={{ "--reveal-delay": "100ms" }} className="wrap">
-      <Marquee
-        items={listProyek}
-        rows={1}
-        secondsPerItem={10}
-        itemWidth="21rem"
-        renderItem={(project, { isClone }) => (
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {listProyek.map((project) => (
           <button
+            key={project.id}
             type="button"
-            tabIndex={isClone ? -1 : 0}
             onClick={() => onSelect(project)}
             className="card card-hover group flex w-full cursor-pointer flex-col overflow-hidden text-left"
           >
@@ -45,8 +40,8 @@ const Projects = ({ onSelect }) => (
               <span className="line-clamp-2 text-sm leading-relaxed text-muted">{project.subtitle}</span>
             </span>
           </button>
-        )}
-      />
+        ))}
+      </div>
     </div>
   </section>
 );
