@@ -106,11 +106,10 @@ import Project8 from "/assets/project/drone_slam.jpg";
 import DroneSlamG1 from "/assets/project/droneslam_gallery_1.jpg";
 import DroneSlamG2 from "/assets/project/droneslam_gallery_2.jpg";
 import CompGraphG1 from "/assets/project/compgraph_gallery_1.jpg";
-import CompGraphG2 from "/assets/project/compgraph_gallery_2.jpg";
 import VoKeypoints from "/assets/project/vo_gallery_keypoints.jpg";
-import VoCompare from "/assets/project/vo_gallery_compare.jpg";
-import VoSetting from "/assets/project/vo_setting.jpg";
-import PicoG1 from "/assets/project/pico_gallery_1.jpg";
+import VoStraight from "/assets/project/vo_orb_straight.jpg";
+import VoCurve from "/assets/project/vo_orb_curve.jpg";
+import PicoBoard from "/assets/project/pico_board.jpg";
 import PicoG2 from "/assets/project/pico_gallery_2.jpg";
 import SuperG1 from "/assets/project/super_gallery_1.jpg";
 import SuperG2 from "/assets/project/super_gallery_2.jpg";
@@ -159,8 +158,8 @@ export const listProyek = [
     gradient: "linear-gradient(145deg, #F59E0B, #000)",
     url: "https://github.com/Alex111145/CompGraph",
     gallery: [
+      { src: Project5, caption: "Bedroom scene rendered with the free camera" },
       { src: CompGraphG1, caption: "Same scene in wireframe mode (F key)" },
-      { src: CompGraphG2, caption: "Top orthographic camera with planar shadows" },
     ],
     dad: "75",
   },
@@ -172,14 +171,13 @@ export const listProyek = [
     fullDescription: "Project at SUPSI: visual odometry for a wheeled robot with a downward OAK-D Pro camera, comparing classic feature pipelines (ORB/SIFT) with the VGGT AI model.",
     cvDescription: "Visual odometry for a wheeled robot with a downward camera: classic (ORB-SIFT) vs VGGT.",
     anno: "2027",
-    soon: true,
     borderColor: "#06B6D4",
     gradient: "linear-gradient(145deg, #06B6D4, #000)",
     url: "https://github.com/Alex111145/odometry_orb_sift_vggt",
     gallery: [
+      { src: VoStraight, caption: "ORB point cloud and trajectory on a 4 m straight run" },
+      { src: VoCurve, caption: "ORB point cloud and trajectory on a run with a curve" },
       { src: VoKeypoints, caption: "ORB keypoints on a floor photo from the nadir camera" },
-      { src: VoCompare, caption: "Same closed-loop trip: ORB, SIFT and VGGT trajectories" },
-      { src: VoSetting, caption: "Setup: robot with the downward camera and an ArUco marker" },
     ],
     dad: "100",
   },
@@ -191,12 +189,11 @@ export const listProyek = [
     fullDescription: "Team project at SUPSI: a Pico W with an SHT3x sensor sends temperature and humidity over MQTT to a FastAPI web app with live charts and LLM advice via MCP. C firmware tested on the board, Docker and GitLab CI/CD.",
     cvDescription: "Pico W sends sensor data over MQTT to a FastAPI web app with LLM advice via MCP, Docker and GitLab CI/CD.",
     anno: "2027",
-    soon: true,
     borderColor: "#C51A4A",
     gradient: "linear-gradient(180deg, #C51A4A, #000)",
     url: "https://github.com/Alex111145/TSM_PicoW_Blinky",
     gallery: [
-      { src: PicoG1, caption: "Live readings, 48 h chart and climate recommendation" },
+      { src: PicoBoard, caption: "Raspberry Pi Pico board (RP2040) that runs the C firmware" },
       { src: PicoG2, caption: "C4 container architecture of the system" },
     ],
     dad: "150",
