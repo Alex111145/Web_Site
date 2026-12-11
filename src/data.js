@@ -228,7 +228,7 @@ export const listProyek = [
     anno: "2025",
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
-    url: "https://github.com/Alex111145/ArtigianatoOnline",
+    url: "https://github.com/GDev96/ArtigianatoOnline-2.0",
     gallery: [
       { src: ArtigG1, caption: "Public artisan product catalogue with prices" },
       { src: ArtigG2, caption: "Artisan dashboard: sales chart and product management" },
