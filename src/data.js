@@ -100,9 +100,22 @@ export const listTools = [
 import Project2 from "/assets/project/super.png"; 
 import Project3 from "/assets/project/artigiano.jpg"; 
 import Project5 from "/assets/project/compgraph.jpg";
-import Project6 from "/assets/project/pico.jpg";
-import Project7 from "/assets/project/visual_slam.jpg";
+import Project6 from "/assets/project/pico_dashboard.jpg";
+import Project7 from "/assets/project/vo_cloud_trajectory.jpg";
 import Project8 from "/assets/project/drone_slam.jpg";
+import DroneSlamG1 from "/assets/project/droneslam_gallery_1.jpg";
+import DroneSlamG2 from "/assets/project/droneslam_gallery_2.jpg";
+import CompGraphG1 from "/assets/project/compgraph_gallery_1.jpg";
+import CompGraphG2 from "/assets/project/compgraph_gallery_2.jpg";
+import VoKeypoints from "/assets/project/vo_gallery_keypoints.jpg";
+import VoCompare from "/assets/project/vo_gallery_compare.jpg";
+import VoSetting from "/assets/project/vo_setting.jpg";
+import PicoG1 from "/assets/project/pico_gallery_1.jpg";
+import PicoG2 from "/assets/project/pico_gallery_2.jpg";
+import SuperG1 from "/assets/project/super_gallery_1.jpg";
+import SuperG2 from "/assets/project/super_gallery_2.jpg";
+import ArtigG1 from "/assets/project/artig_gallery_1.jpg";
+import ArtigG2 from "/assets/project/artig_gallery_2.jpg";
 
 // --- AZIENDA / SOFTWARE DI PUNTA ---
 import SolarDinoImg from "/assets/project/solar.png"; 
@@ -127,6 +140,10 @@ export const listProyek = [
     soon: true,
     borderColor: "#EC4899",
     gradient: "linear-gradient(145deg, #EC4899, #000)",
+    gallery: [
+      { src: DroneSlamG1, caption: "Concept: keyframes along the flight and a loop closure link" },
+      { src: DroneSlamG2, caption: "Concept: map drift before and after loop closure" },
+    ],
     dad: "50",
   },
   {
@@ -141,6 +158,10 @@ export const listProyek = [
     borderColor: "#F59E0B",
     gradient: "linear-gradient(145deg, #F59E0B, #000)",
     url: "https://github.com/Alex111145/CompGraph",
+    gallery: [
+      { src: CompGraphG1, caption: "Same scene in wireframe mode (F key)" },
+      { src: CompGraphG2, caption: "Top orthographic camera with planar shadows" },
+    ],
     dad: "75",
   },
   {
@@ -150,10 +171,16 @@ export const listProyek = [
     subtitle: "A downward camera tracks a wheeled robot from the floor texture...",
     fullDescription: "Project at SUPSI: visual odometry for a wheeled robot with a downward OAK-D Pro camera, comparing classic feature pipelines (ORB/SIFT) with the VGGT AI model.",
     cvDescription: "Visual odometry for a wheeled robot with a downward camera: classic (ORB-SIFT) vs VGGT.",
-    anno: "2026",
+    anno: "2027",
     soon: true,
     borderColor: "#06B6D4",
     gradient: "linear-gradient(145deg, #06B6D4, #000)",
+    url: "https://github.com/Alex111145/odometry_orb_sift_vggt",
+    gallery: [
+      { src: VoKeypoints, caption: "ORB keypoints on a floor photo from the nadir camera" },
+      { src: VoCompare, caption: "Same closed-loop trip: ORB, SIFT and VGGT trajectories" },
+      { src: VoSetting, caption: "Setup: robot with the downward camera and an ArUco marker" },
+    ],
     dad: "100",
   },
   {
@@ -163,10 +190,15 @@ export const listProyek = [
     subtitle: "Pico W sensor data over MQTT to a web dashboard with LLM advice...",
     fullDescription: "Team project at SUPSI: a Pico W with an SHT3x sensor sends temperature and humidity over MQTT to a FastAPI web app with live charts and LLM advice via MCP. C firmware tested on the board, Docker and GitLab CI/CD.",
     cvDescription: "Pico W sends sensor data over MQTT to a FastAPI web app with LLM advice via MCP, Docker and GitLab CI/CD.",
-    anno: "2026",
+    anno: "2027",
     soon: true,
     borderColor: "#C51A4A",
     gradient: "linear-gradient(180deg, #C51A4A, #000)",
+    url: "https://github.com/Alex111145/TSM_PicoW_Blinky",
+    gallery: [
+      { src: PicoG1, caption: "Live readings, 48 h chart and climate recommendation" },
+      { src: PicoG2, caption: "C4 container architecture of the system" },
+    ],
     dad: "150",
   },
   {
@@ -180,6 +212,10 @@ export const listProyek = [
     borderColor: "#8B5CF6",
     gradient: "linear-gradient(145deg, #8B5CF6, #000)",
     url: "https://github.com/Alex111145/SuperResolution",
+    gallery: [
+      { src: SuperG1, caption: "Hybrid HAT + RRDB GAN generator architecture" },
+      { src: SuperG2, caption: "Dataset pipeline: Hubble vs ground-based images" },
+    ],
     dad: "200",
   },
   {
@@ -193,6 +229,10 @@ export const listProyek = [
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
     url: "https://github.com/Alex111145/ArtigianatoOnline",
+    gallery: [
+      { src: ArtigG1, caption: "Public artisan product catalogue with prices" },
+      { src: ArtigG2, caption: "Artisan dashboard: sales chart and product management" },
+    ],
     dad: "300",
   }
 ];
