@@ -107,7 +107,6 @@ import DroneSlamG1 from "/assets/project/droneslam_gallery_1.jpg";
 import DroneSlamG2 from "/assets/project/droneslam_gallery_2.jpg";
 import CompGraphG1 from "/assets/project/compgraph_gallery_1.jpg";
 import VoKeypoints from "/assets/project/vo_gallery_keypoints.jpg";
-import VoStraight from "/assets/project/vo_orb_straight.jpg";
 import VoCurve from "/assets/project/vo_orb_curve.jpg";
 import PicoBoard from "/assets/project/pico_board.jpg";
 import PicoG2 from "/assets/project/pico_gallery_2.jpg";
@@ -175,7 +174,6 @@ export const listProyek = [
     gradient: "linear-gradient(145deg, #06B6D4, #000)",
     url: "https://github.com/Alex111145/odometry_orb_sift_vggt",
     gallery: [
-      { src: VoStraight, caption: "ORB point cloud and trajectory on a 4 m straight run" },
       { src: VoCurve, caption: "ORB point cloud and trajectory on a run with a curve" },
       { src: VoKeypoints, caption: "ORB keypoints on a floor photo from the nadir camera" },
     ],
