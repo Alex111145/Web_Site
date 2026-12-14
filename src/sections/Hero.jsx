@@ -74,10 +74,6 @@ const Hero = ({ onDownloadCV }) => {
               <div className="min-w-0">
                 <p className="font-display text-ink text-xl leading-tight">Alessio Gervasini</p>
                 <p className="text-sm text-ink-2">Master&rsquo;s student · SUPSI</p>
-                <p className="font-mono text-xs text-muted mt-1 flex items-center gap-2 flex-wrap">
-                  @alessiogervasini
-                  <span className="tag"><span className="hero-dot w-2 h-2 rounded-full" style={{ background: "#2F9E6B" }} aria-hidden="true" />Online</span>
-                </p>
               </div>
               <button type="button" className="btn btn-accent !min-h-11 !px-4 !text-sm" onClick={goContact}>
                 Contact
