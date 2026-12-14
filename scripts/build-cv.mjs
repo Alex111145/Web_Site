@@ -39,7 +39,7 @@ const skills = listTools.filter((t) => t.done && t.cv !== false).map((t) => t.cv
 const certs = listCertifications
   .filter((c) => c.cv !== false && (c.certImage !== null || c.cv === true))
   .sort((a, b) => Number(b.cvSortYear ?? b.anno) - Number(a.cvSortYear ?? a.anno));
-const projects = listProyek.map((p) => ({ title: p.title, anno: p.anno, text: p.cvDescription || p.fullDescription }));
+const projects = listProyek.map((p) => ({ title: p.title, anno: p.cvAnno ?? p.anno, text: p.cvDescription || p.fullDescription }));
 
 // skills: 2 columns, long names on the left; rows shrink when the list grows (box 553pt → 718pt)
 const skillRows = Math.max(1, Math.ceil(skills.length / 2));
