@@ -70,12 +70,6 @@ const About = () => {
           ))}
         </dl>
 
-        <div className="mt-14 md:mt-16" data-reveal>
-          <span className="block w-12 h-px bg-accent mb-5" aria-hidden="true" />
-          <p className="font-display italic text-accent text-[clamp(1.6rem,1.1rem+1.8vw,2.6rem)] leading-tight tracking-[-0.01em]">
-            From data noise to intelligent choices.
-          </p>
-        </div>
       </div>
     </section>
   );

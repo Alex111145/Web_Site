@@ -63,7 +63,6 @@ const Footer = ({ onDownloadCV }) => (
 
       <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-6 md:flex-row md:items-center md:justify-between">
         <p className="text-sm text-on-night-muted">© {new Date().getFullYear()} Alessio Gervasini</p>
-        <p className="font-mono text-xs text-on-night-muted">From data noise to intelligent choices.</p>
         <a href="#top" className={`${linkCls} gap-2 text-sm`}>
           Back to top <IconArrowDown className="size-4 rotate-180" />
         </a>
