@@ -1,5 +1,5 @@
 // Builds public/assets/Alessio_Gervasini_CV.pdf (blue v3 design) from src/data.js.
-// Skills = tools with done:true and cv !== false (cvNama overrides the name), certifications = the ones with a certImage or cv:true (cvAnno/cvSortYear override),
+// Skills = tools with done:true and cv !== false (cvNama overrides the name), certifications = the ones with a certImage or cv:true, never cv:false (cvAnno/cvSortYear override),
 // projects = listProyek (cvDescription, or fullDescription when missing).
 // Rendered with the local Google Chrome (headless print to PDF).
 // Usage: npm run cv   (also runs inside npm run deploy)
@@ -37,7 +37,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 const skills = listTools.filter((t) => t.done && t.cv !== false).map((t) => t.cvNama ?? t.nama).sort((a, b) => b.length - a.length);
 const certs = listCertifications
-  .filter((c) => c.certImage !== null || c.cv === true)
+  .filter((c) => c.cv !== false && (c.certImage !== null || c.cv === true))
   .sort((a, b) => Number(b.cvSortYear ?? b.anno) - Number(a.cvSortYear ?? a.anno));
 const projects = listProyek.map((p) => ({ title: p.title, anno: p.anno, text: p.cvDescription || p.fullDescription }));
 

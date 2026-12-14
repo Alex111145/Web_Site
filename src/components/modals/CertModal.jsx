@@ -14,7 +14,7 @@ const CertModal = ({ isOpen, onClose, cert }) => {
         isOpen={isOpen}
         onClose={onClose}
         size="xl"
-        kicker={`${cert.ket} · ${cert.certImage ? cert.anno : "Soon..."}`}
+        kicker={`${cert.ket} · ${cert.status ?? (cert.certImage ? cert.anno : "Soon...")}`}
         title={cert.nama}
       >
         {cert.desc && <p className="lead max-w-3xl">{cert.desc}</p>}
@@ -36,8 +36,8 @@ const CertModal = ({ isOpen, onClose, cert }) => {
             </button>
           ) : (
             <div className="min-h-[260px] grid place-content-center gap-1 text-center rounded-lg border border-dashed border-line">
-              <p className="font-mono text-2xl text-ink">Soon...</p>
-              <p className="text-sm text-muted">Certificate not yet uploaded</p>
+              <p className="font-mono text-2xl text-ink">{cert.status ?? "Soon..."}</p>
+              <p className="text-sm text-muted">{cert.status ? "Certification in progress" : "Certificate not yet uploaded"}</p>
             </div>
           )}
         </div>

@@ -43,7 +43,7 @@ const Certifications = ({ onSelect }) => (
             <span className="min-w-0 flex-1">
               <span className="block text-[15px] font-semibold leading-snug text-ink line-clamp-2">{cert.nama}</span>
               <span className="block truncate text-[13px] text-muted">{cert.ket}</span>
-              <span className={`tag mt-1.5 ${cert.date ? "" : "tag-soon"}`}>{cert.date ? cert.anno : "Soon..."}</span>
+              <span className={`tag mt-1.5 ${cert.date ? "" : "tag-soon"}`}>{cert.status ?? (cert.date ? cert.anno : "Soon...")}</span>
             </span>
           </button>
         )}
